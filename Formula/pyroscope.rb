@@ -6,16 +6,16 @@ class Pyroscope < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.0/pyroscope_2.5.0_darwin_amd64.tar.gz"
-      sha256 "a5d9d4e5daf8685521cb3372e3b4c102b22db3990eec23b3f8747062167aef9e"
+      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/pyroscope_2.5.1_darwin_amd64.tar.gz"
+      sha256 "4cd91c1e8d41deb4eac11bbd0624530adb876755f2927531c7cba42d60a72bc5"
 
       define_method :install do
         bin.install "pyroscope"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.0/pyroscope_2.5.0_darwin_arm64.tar.gz"
-      sha256 "fb4b2a6a8aa0039f69d7f09f1ae8b7b13c7daff358bf19df0fac7def77d0448b"
+      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/pyroscope_2.5.1_darwin_arm64.tar.gz"
+      sha256 "670e08bc5ceaec5f4b75899bc43c08488924c4b35fbee12a03cbc463a6baf1a9"
 
       define_method :install do
         bin.install "pyroscope"
@@ -25,16 +25,16 @@ class Pyroscope < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.0/pyroscope_2.5.0_linux_amd64.tar.gz"
-      sha256 "9cc3a61d86c5884da3978eb47ba050bc317a15844b53fbd62229439b26b3cdb7"
+      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/pyroscope_2.5.1_linux_amd64.tar.gz"
+      sha256 "65182f7e2caf15ffd7ed6f3493343957f3ba77215cc8b7d5ab0b08dea49c31e8"
 
       define_method :install do
         bin.install "pyroscope"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.0/pyroscope_2.5.0_linux_arm64.tar.gz"
-      sha256 "20e42642260eca117c274c76e6c32947beffcdb731dc308715b10b017e851821"
+      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/pyroscope_2.5.1_linux_arm64.tar.gz"
+      sha256 "edf8735cefb595723ecc469477e7f0ede90e87e7b30f9de3b40e3d5f7c20387e"
 
       define_method :install do
         bin.install "pyroscope"

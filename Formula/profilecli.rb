@@ -6,16 +6,16 @@ class Profilecli < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.0/profilecli_2.5.0_darwin_amd64.tar.gz"
-      sha256 "108d11fd62969ea351834d2089d70ed4d1ce47a813eb1ee5f455177ec1be4164"
+      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/profilecli_2.5.1_darwin_amd64.tar.gz"
+      sha256 "26a6e3be054ceb165ebcc29c8bc7231b4047394ddf04995dc5330fe232d6c94e"
 
       define_method :install do
         bin.install "profilecli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.0/profilecli_2.5.0_darwin_arm64.tar.gz"
-      sha256 "e0c9aff8f00e9b593826618f5d9b9f7aebd69c5afc6d3540f1b48620f3ae72fe"
+      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/profilecli_2.5.1_darwin_arm64.tar.gz"
+      sha256 "da82ae42dee4c57b6ed0deb91804b125943a7d189f4be0f0a171121fcb10e58d"
 
       define_method :install do
         bin.install "profilecli"
@@ -25,16 +25,16 @@ class Profilecli < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.0/profilecli_2.5.0_linux_amd64.tar.gz"
-      sha256 "8039a6ea0a6c135fbc2865e0c08df373d372d1cacd9fac63eed52caf1b5b843e"
+      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/profilecli_2.5.1_linux_amd64.tar.gz"
+      sha256 "7855959655601f0f564949252b1e249dce4a99c2864c613302be96f1b63e48a1"
 
       define_method :install do
         bin.install "profilecli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.0/profilecli_2.5.0_linux_arm64.tar.gz"
-      sha256 "174ed7a94d7ccde86fa6399fc8c5e7a72c8a6ac7aba810921ec220818409c772"
+      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/profilecli_2.5.1_linux_arm64.tar.gz"
+      sha256 "72c4b4e423e2e4d2601ad912bd0ac848a63e2a95a166e83f8d4bedef8cb71569"
 
       define_method :install do
         bin.install "profilecli"
