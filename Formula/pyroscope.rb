@@ -6,8 +6,8 @@ class Pyroscope < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/pyroscope_2.5.1_darwin_amd64.tar.gz"
-      sha256 "4cd91c1e8d41deb4eac11bbd0624530adb876755f2927531c7cba42d60a72bc5"
+      url "https://github.com/grafana/pyroscope/archive/refs/tags/v2.5.1.tar.gz"
+      sha256 "bd07ad083334b65764c37ab8f7d34a4737a85a7dc266185537ec9387d3a2a12d"
 
       define_method :install do
         bin.install "pyroscope"
