@@ -6,8 +6,8 @@ class Profilecli < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/grafana/pyroscope/releases/download/v2.5.1/profilecli_2.5.1_darwin_amd64.tar.gz"
-      sha256 "26a6e3be054ceb165ebcc29c8bc7231b4047394ddf04995dc5330fe232d6c94e"
+      url "https://github.com/grafana/pyroscope/archive/refs/tags/v2.5.1.tar.gz"
+      sha256 "bd07ad083334b65764c37ab8f7d34a4737a85a7dc266185537ec9387d3a2a12d"
 
       define_method :install do
         bin.install "profilecli"
